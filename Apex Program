@@ -1,0 +1,14 @@
+public class Calculator {
+
+    public static void main() {
+
+        Integer a = 20;
+        Integer b = 10;
+
+        Integer addition = a + b;
+        Integer subtraction = a - b;
+
+        System.debug('Addition: ' + addition);
+        System.debug('Subtraction: ' + subtraction);
+    }
+}
